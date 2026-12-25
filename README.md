@@ -1,71 +1,36 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=Meima%20Ely&fontSize=90&fontColor=white&animation=twinkling" />
-</p>
+# Meima Ely — AI Engineer junior
 
-<h1 align="center">👋 Hi there! I'm Meima Ely</h1>
+📍 Nouakchott, Mauritanie (GMT) · Disponible immédiatement, 100 % à distance
 
-<p align="center">
-  <a href="mailto:elymeima9@gmail.com"><img src="https://img.shields.io/badge/Gmail-elymeima9@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/+222771346486"><img src="https://img.shields.io/badge/WhatsApp-+222%20771346486-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/elymeima"><img src="https://img.shields.io/badge/LinkedIn-elymeima-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/elymeima"><img src="https://img.shields.io/badge/GitHub-elymeima-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+Diplômé du Master Big Data & Intelligence Artificielle (Université Ibn Tofail, 2026).
+Je construis des systèmes RAG, des agents LLM et des outils d'automatisation de documents.
 
-<p align="center">📍 Kénitra, Morocco</p>
-<p align="center"><strong>Master's Student in Big Data & Artificial Intelligence (2024 – 2026)</strong></p>
+## Expérience
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=elymeima&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+**Développeur IA, stagiaire — BrainCode (Paris, à distance) · avril – juin 2026**
+- FillAI : système IA/RAG qui génère des contrats, factures et formulaires PDF, livré en moins d'un mois
+- Agent connecté à des outils avec MCP et Telegram
+- Intégration des API Anthropic et OpenAI
 
-### 🚀 About Me
-I'm a passionate **Data Enthusiast** specializing in **Data Analysis**, **Machine Learning**, and **Data Engineering**.  
-I love building end-to-end data pipelines, web scraping solutions, and predictive models that solve real-world problems.
+**Data Scientist, stagiaire — SysKat Mauritanie (à distance) · sept. – déc. 2025**
+- Agent RAG 100 % local pour analyser des documents PDF/DOCX hors ligne
 
-Currently seeking **internships or company projects** to gain hands-on experience and contribute to impactful AI/Data initiatives! 💼
+## Projets
 
-**Languages Spoken:**  
-🇲🇦 Arabic (Native) • 🇫🇷 French (DELF B2) • 🇬🇧 English (Intermediate)
+- [RAG-Local-Phi3](https://github.com/Meima-Ely/RAG-Local-Phi3) : RAG local en Python
+- [analyses_tweet](https://github.com/Meima-Ely/analyses_tweet) : analyse de tweets en temps réel avec Spark, Kafka et HDFS
+- Assistant de réunions multi-agents (projet de Master) : CrewAI, MCP, ChromaDB, Whisper
 
-### 💼 Experience & Projects
-- **Internship at SysKat-Mauritanie** *(Remote • September 2025 – Ongoing)*  
-  → Built a **local RAG agent** for offline PDF/DOCX analysis using Python  
-  → Automated **Indeed job scraping** with Selenium + Created a job offers database  
-  → Developed an interactive **Dash dashboard** for job market trend visualization
+## Compétences
 
-- **Academic Projects**  
-  → **Order Delivery Punctuality Prediction** – Supervised learning models (Pandas, Scikit-Learn)  
-  → **YouTube Data Scraping & Visualization** – BeautifulSoup + YouTube API → Power BI dashboards
+**IA :** RAG, LangChain, CrewAI, MCP, Ollama, API Anthropic et OpenAI
+**Langages :** Python, SQL, TypeScript
+**Données :** PostgreSQL, MongoDB, ChromaDB, Docker
 
-### 🛠️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,tensorflow,keras,selenium,azure,postgres,streamlit&perline=6" />
-</p>
+## Langues
 
-<p align="center">
-  <strong>Others:</strong> R • Java • C++ • Bash • BeautifulSoup • Matplotlib/Seaborn • MySQL • Oracle DB • Tesseract OCR
-</p>
+Arabe (langue maternelle) · Français (DELF B2) · Anglais (intermédiaire)
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=elymeima&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elymeima&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+## Contact
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=elymeima&theme=tokyonight&hide_border=true" />
-</p>
-
-### 🎯 Fun Facts & Hobbies
-- 🏀 Basketball lover  
-- 🎬 Movie enthusiast  
-- 🤖 Passionate about IoT projects  
-- 🎮 Competitive gamer  
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer" />
-</p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=elymeima.elymeima" />
-</p>
+elymeima9@gmail.com · [LinkedIn](https://www.linkedin.com/in/ely-meima-9598ba374)
